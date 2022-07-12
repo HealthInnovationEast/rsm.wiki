@@ -32,7 +32,7 @@ Assumes use case is Windows with running commands in vscode terminal using bash 
    
    **_Do not continue until issues are resolved, downstream steps will re-validate and fail if not._**
 
-1. Convert or write directly to the DB
+1. Convert or write directly to the DB (requires VPN to be active)
 
    ```bash
    # generate CSV for manual import to DB
